@@ -1,0 +1,5 @@
+{
+  "name": "Plant Whisperer AI",
+  "description": "An intelligent plant care assistant that analyzes your plant's needs from a photo. Get beginner-friendly care instructions, fertilizer recommendations, and browse a comprehensive plant dictionary. Supports multiple languages.",
+  "requestFramePermissions": []
+}
